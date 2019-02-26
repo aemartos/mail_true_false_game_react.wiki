@@ -5,5 +5,5 @@ Mail True False Game React es un juego configurable de código abierto desarroll
 Este juego se ha desarrollado utilizando [RESCORM](https://github.com/agordillo/RESCORM). Además de la documentación ofrecida en esta Wiki, se aconseja consultar la [documentación oficial de RESCORM](https://github.com/agordillo/RESCORM/wiki).
 
 # Documentación  
-* [JSON de configuración de contenidos](https://github.com/ging/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-contenidos)
+* [JSON de configuración de contenidos](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-contenidos)
 * [JSON de configuración de desarrolladores](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-para-desarrolladores)
