@@ -6,4 +6,4 @@ Este juego se ha desarrollado utilizando [RESCORM](https://github.com/agordillo/
 
 # Documentación  
 * [JSON de configuración de contenidos](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-contenidos)
-* [JSON de configuración de desarrolladores](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-para-desarrolladores)
+* [JSON de configuración de desarrolladores](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-desarrolladores)
