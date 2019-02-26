@@ -58,9 +58,9 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 | Key           | Descripción |
 |:-------------|:-------------|
 | text | Texto plano. |
-| image | Puede contener tres parámetros: alignment (alineación de la imagen: left, right, center), size (tamaño en px) y |
-| link |  |
-| button |  |
-| footer |  |
+| image | Puede contener tres parámetros: **alignment** (alineación de la imagen: left, right, center), **size** (tamaño en px) y **href** (donde está alojada la imagen). |
+| link | Contiene dos parámetros: **text** (texto que aparece en en link) y **href** (URL a la que apunta el link). |
+| button | Puede contener 4 parámetros: **color** (color del background del botón), **text** (texto que precede al botón), **buttonContent** (texto que aparece en el botón) y **href** (URL a la que apunta el botón). |
+| footer | Contiene solo campos **text**, que contienen textos planos. |
 
 <br/>
