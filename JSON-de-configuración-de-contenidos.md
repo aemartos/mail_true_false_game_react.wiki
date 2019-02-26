@@ -28,12 +28,17 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 
 | Key           | Descripción |
 |:-------------|:-------------|
-| path | Link del sitio web o imagen del mismo |
-| type | Tipo de contenido que se va a renderizar: img o iframe |
 | source_name | Título del sitio web que se va a visualizar |
 | source_url | Link del sitio web | 
 | secure | Si la URL introducida en los campos anteriores es segura o no (true/false) | 
 | true_or_false | Si la respuesta correcta a la pregunta asociada al sitio web es verdadera o falsa (true/false) | 
 | score | La puntuación de cada pregunta asociada a cada sitio web (number) | 
+| subject | Asunto del mail. |
+| preview | Previsualización del contenido del mail. |
+| date | Fecha del mail. |
+| mailer | Quién envía el mail. |
+| mailContent | Contenido del mail, explicado más abajo. |
 | feedback_path | URL del sitio web o imagen a mostrar en la reatroalimentación. Si se deja en blanco no se mostrará nada. | 
+| feedback_search | Búsqueda en Google relacionada con el mail en cuestión. |
+| feedback_sitename | Nombre de la fuente del feedback_path. |
 <br/>
