@@ -1,6 +1,6 @@
 Para personalizar cada aplicación creada con Mail True False Game React es necesario crear un archivo JSON, como por ejemplo **mails.json**, en el que se defina su configuración (título de contenido, los diferentes textos que aparecen, el contenido de cada mail...). Se pueden ver varios ejemplos de archivos de configuración probados [aquí](https://github.com/aemartos/mail_true_false_game_react/tree/master/app/config/examples).
 
-Este archivo se coloca en /app/config/examples/xxx.json sustituyendo xxx por el nombre deseado. Además, se tiene que modificar el archivo de configuration **config.js** de acuerdo a lo indicado en la guía [JSON de configuración para desarrolladores](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-para-desarrolladores).
+Este archivo se coloca en /app/config/examples/xxx.json sustituyendo xxx por el nombre deseado. Además, se tiene que modificar el archivo de configuration **config.js** de acuerdo a lo indicado en la guía [JSON de configuración para desarrolladores](https://github.com/aemartos/mail_true_false_game_react/wiki/JSON-de-configuraci%C3%B3n-de-desarrolladores).
 
 En las siguiente tablas se explican las diferentes opciones que pueden ser especificadas en el archivo JSON de configuración de contenidos:
 
