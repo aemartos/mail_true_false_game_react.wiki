@@ -61,6 +61,6 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 | image | Puede contener 3 parámetros: **alignment** (alineación de la imagen: left, right, center), **size** (tamaño en px) y **href** (donde está alojada la imagen). |
 | link | Puede contener 2 parámetros: **text** (texto que aparece en en link) y **href** (URL a la que apunta el link). |
 | button | Puede contener 4 parámetros: **color** (color del background del botón), **text** (texto que precede al botón), **buttonContent** (texto que aparece en el botón) y **href** (URL a la que apunta el botón). |
-| footer | Contiene solo campos **text**, que contienen textos planos. |
+| footer | Puede contener ilimitados campos **text**, con textos planos. |
 
 <br/>
