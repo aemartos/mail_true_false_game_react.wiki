@@ -41,4 +41,26 @@ En las siguiente tablas se explican las diferentes opciones que pueden ser espec
 | feedback_path | URL del sitio web o imagen a mostrar en la reatroalimentación. Si se deja en blanco no se mostrará nada. | 
 | feedback_search | Búsqueda en Google relacionada con el mail en cuestión. |
 | feedback_sitename | Nombre de la fuente del feedback_path. |
+
+<br/>
+
+**Campos de 'mailContent'**
+
+| Key           | Descripción |
+|:-------------|:-------------|
+| image | Imagen principal del mail. Los parámetros que contiene se explican a continuación. |
+| paragraphs | Contenido del mail, a saber: text, image, link, button y footer. Los parámetros que contiene cada uno se explican a continuación. |
+
+<br/>
+
+**Parámetros de 'paragraphs'**
+
+| Key           | Descripción |
+|:-------------|:-------------|
+| text | Texto plano. |
+| image | Puede contener tres parámetros: alignment (alineación de la imagen: left, right, center), size (tamaño en px) y |
+| link |  |
+| button |  |
+| footer |  |
+
 <br/>
